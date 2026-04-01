@@ -1,0 +1,15 @@
+# Data (restricted)
+data/raw/
+data/interim/
+
+# OS/editor
+.DS_Store
+
+# R / renv
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+
+# Outputs that can be regenerated
+tmp/

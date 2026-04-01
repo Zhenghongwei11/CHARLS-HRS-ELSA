@@ -1,0 +1,4 @@
+cohort	n_age_eligible	n_baseline_intact	n_missing_exposure	n_exposure_ok	n_missing_followup_outcome	n_outcome_ok	n_missing_covariates	n_analyzable_complete_case
+CHARLS	12956	8755	654	8101	718	7383	3712	3671
+HRS	18784	5790	302	5488	601	4887	69	4818
+ELSA	9101	7067	76	6991	1159	5832	709	5123

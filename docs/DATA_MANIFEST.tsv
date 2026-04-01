@@ -1,0 +1,4 @@
+dataset	provider	access_url	local_raw_expected	local_extracted_expected	version_or_release	notes
+CHARLS Harmonized D (Wave 2/3)	CHARLS / Harmonized files portal	https://charls.pku.edu.cn/	data/raw/gateway/charls/H_CHARLS_D_Data.zip	data/interim/extracted/charls/H_CHARLS_D_Data.dta	as provided	Requires registration and approved access; extract `H_CHARLS_D_Data.dta` from the zip
+RAND HRS 1992–2022 v1 (Stata)	RAND / HRS	https://hrsdata.isr.umich.edu/	data/raw/gateway/hrs/randhrs1992_2022v1_STATA.zip	data/interim/extracted/hrs/randhrs1992_2022v1.dta	v1	Requires registration and approved access; extract `randhrs1992_2022v1.dta` from the zip
+ELSA UKDS SN 5050 (Stata)	UK Data Service (SN 5050)	https://beta.ukdataservice.ac.uk/	data/raw/gateway/elsa/*.zip	data/interim/extracted/elsa/gh_elsa_h.dta	SN 5050	Requires registration and approved access; extract `gh_elsa_h.dta` from the zip

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "CHARLS–HRS–ELSA: Social isolation proxy and incident functional decline"
+type: software
+authors:
+  - family-names: Zheng
+    given-names: Hongwei
+repository-code: "https://github.com/Zhenghongwei11/CHARLS-HRS-ELSA"
+license: MIT
+

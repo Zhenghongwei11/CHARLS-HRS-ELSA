@@ -1,0 +1,4 @@
+cohort	age_cutoff	n_age_eligible	n_baseline_intact	n_baseline_intact_nonmissing_exposure	n_analyzable
+CHARLS	50	12956	8755	8101	3671
+ELSA	50	9101	7067	6991	5123
+HRS	50	18784	5790	5488	4818

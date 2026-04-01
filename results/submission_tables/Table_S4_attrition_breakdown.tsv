@@ -1,0 +1,4 @@
+cohort	age_eligible	baseline_intact	missing_exposure	missing_followup_outcome	missing_covariates	analyzable
+CHARLS	12,956	8,755	654	718	3,712	3,671
+HRS	18,784	5,790	302	601	69	4,818
+ELSA	9,101	7,067	76	1,159	709	5,123

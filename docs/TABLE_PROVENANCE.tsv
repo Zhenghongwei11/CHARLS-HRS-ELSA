@@ -1,0 +1,7 @@
+table_id	output_tsv	script_or_source	input_tables
+Table 1	results/submission_tables/Table_1_baseline_characteristics.tsv	scripts/descriptives/run_weighted_baseline_table1.R	data/interim/extracted/*/*.dta
+Table 2	results/submission_tables/Table_2_primary_models.tsv	results/effect_sizes/model2_iso2c_by_cohort.tsv	results/effect_sizes/model2_iso2c_by_cohort.tsv
+Table S3	results/submission_tables/Table_S3_placebo_time_falsification.tsv	results/sensitivity/placebo_time_falsification.tsv	results/sensitivity/placebo_time_falsification.tsv
+Table S4	results/submission_tables/Table_S4_attrition_breakdown.tsv	results/missingness/attrition_breakdown_w2w3.tsv	results/missingness/attrition_breakdown_w2w3.tsv
+Table S5	results/submission_tables/Table_S5_measurement_gate_summary.tsv	results/harmonization/gate0_component_*	results/harmonization/gate0_component_prevalence_baseline_intact.tsv;results/harmonization/gate0_component_correlations.tsv;results/harmonization/gate0_component_screens.tsv
+

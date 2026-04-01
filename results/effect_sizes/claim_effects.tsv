@@ -1,0 +1,11 @@
+claim_id	dataset_id	outcome	time_window	model	effect_type	term	effect	ci_lower	ci_upper	pvalue	n
+C1	CHARLS	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat1	1.4306	1.09983	1.86086	0.00760162	3671
+C1	CHARLS	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat2	0.937107	0.510062	1.72169	0.834205	3671
+C1	ELSA	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat1	1.05643	0.825924	1.35127	0.662029	5123
+C1	ELSA	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat2	1.37796	0.979051	1.93939	0.0659764	5123
+C1	HRS	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat1	1.01913	0.83381	1.24564	0.853174	4818
+C1	HRS	incident_functional_decline	wave2_to_wave3	survey_weighted_logit_adj	OR	iso_cat2	1.45191	1.11535	1.89004	0.00558243	4818
+C1	meta_random_effects	incident_functional_decline	wave2_to_wave3	random_effects_meta_DL	OR	iso_cat1	1.14114	0.93303	1.39568	0.198709	13612
+C1	meta_random_effects	incident_functional_decline	wave2_to_wave3	random_effects_meta_DL	OR	iso_cat2	1.36244	1.11829	1.6599	0.00214312	13612
+C2	meta_heterogeneity	incident_functional_decline	wave2_to_wave3	random_effects_meta_DL	I2	iso_cat1	54.4533	NA	NA	0.111298	3
+C2	meta_heterogeneity	incident_functional_decline	wave2_to_wave3	random_effects_meta_DL	I2	iso_cat2	0	NA	NA	0.43131	3
