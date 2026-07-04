@@ -5,10 +5,9 @@ suppressPackageStartupMessages({
   library(survey)
 })
 
-# Placebo-time falsification:
-# - Use follow-up (wave 3) isolation to "predict" baseline (wave 2) functional limitation.
-# - Non-null associations are consistent with reverse causation / time-order entanglement and
-#   motivate the baseline-intact incident design for the main claim.
+# Temporal-order diagnostic:
+# - Use follow-up (wave 3) isolation to predict baseline (wave 2) functional limitation.
+# - Non-null associations are consistent with reverse-order association and time-order entanglement.
 
 out_dir <- "results/sensitivity"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
@@ -126,9 +125,9 @@ read_hrs <- function(path) {
     )
 }
 
-fit_placebo <- function(df) {
+fit_temporal_order <- function(df) {
   cohort_name <- unique(df$cohort)
-  if (length(cohort_name) != 1) stop("Expected single cohort in fit_placebo.")
+  if (length(cohort_name) != 1) stop("Expected single cohort in fit_temporal_order.")
   cohort_name <- cohort_name[[1]]
 
   df2 <- df %>%
@@ -159,7 +158,7 @@ fit_placebo <- function(df) {
       cohort = cohort_name,
       outcome = "baseline_any_lim_w2",
       exposure = "iso_score_w3",
-      model = "placebo_time_age_sex",
+      model = "temporal_order_age_sex",
       n = nrow(df2),
       or = exp(log_or),
       ci_low = exp(log_or - 1.96 * se),
@@ -173,11 +172,10 @@ elsa <- read_elsa("data/interim/extracted/elsa/gh_elsa_h.dta")
 hrs <- read_hrs("data/interim/extracted/hrs/randhrs1992_2022v1.dta")
 
 out <- bind_rows(
-  fit_placebo(charls),
-  fit_placebo(hrs),
-  fit_placebo(elsa)
+  fit_temporal_order(charls),
+  fit_temporal_order(hrs),
+  fit_temporal_order(elsa)
 )
 
-write_tsv(out, file.path(out_dir, "placebo_time_falsification.tsv"))
-cat("Wrote: results/sensitivity/placebo_time_falsification.tsv\n")
-
+write_tsv(out, file.path(out_dir, "temporal_order_diagnostic.tsv"))
+cat("Wrote: results/sensitivity/temporal_order_diagnostic.tsv\n")

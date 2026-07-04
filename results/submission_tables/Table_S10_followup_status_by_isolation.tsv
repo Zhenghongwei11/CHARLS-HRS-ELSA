@@ -1,0 +1,55 @@
+Cohort	Isolation score	Follow-up interview/death status	Weighted %	Unweighted no.
+CHARLS	0	Interviewed and alive	90.2	5850
+CHARLS	0	Died by/before follow-up wave	1.4	100
+CHARLS	0	Non-response, known alive	3.9	233
+CHARLS	0	Alive/dead status unknown	4.5	197
+CHARLS	0	Dropped from sample	0.0	0
+CHARLS	0	Not applicable/missing	0.0	0
+CHARLS	1	Interviewed and alive	87.0	1427
+CHARLS	1	Died by/before follow-up wave	4.1	38
+CHARLS	1	Non-response, known alive	2.9	48
+CHARLS	1	Alive/dead status unknown	6.0	58
+CHARLS	1	Dropped from sample	0.0	0
+CHARLS	1	Not applicable/missing	0.0	0
+CHARLS	2	Interviewed and alive	86.9	134
+CHARLS	2	Died by/before follow-up wave	1.1	1
+CHARLS	2	Non-response, known alive	5.6	7
+CHARLS	2	Alive/dead status unknown	6.4	8
+CHARLS	2	Dropped from sample	0.0	0
+CHARLS	2	Not applicable/missing	0.0	0
+HRS	0	Interviewed and alive	90.3	3069
+HRS	0	Died by/before follow-up wave	5.0	151
+HRS	0	Non-response, known alive	4.7	160
+HRS	0	Alive/dead status unknown	0.0	0
+HRS	0	Dropped from sample	0.0	0
+HRS	0	Not applicable/missing	0.0	0
+HRS	1	Interviewed and alive	87.2	1390
+HRS	1	Died by/before follow-up wave	6.6	110
+HRS	1	Non-response, known alive	6.2	100
+HRS	1	Alive/dead status unknown	0.0	0
+HRS	1	Dropped from sample	0.0	0
+HRS	1	Not applicable/missing	0.0	0
+HRS	2	Interviewed and alive	84.8	432
+HRS	2	Died by/before follow-up wave	8.7	42
+HRS	2	Non-response, known alive	6.6	34
+HRS	2	Alive/dead status unknown	0.0	0
+HRS	2	Dropped from sample	0.0	0
+HRS	2	Not applicable/missing	0.0	0
+ELSA	0	Interviewed and alive	83.0	4230
+ELSA	0	Died by/before follow-up wave	2.0	92
+ELSA	0	Non-response, known alive	6.5	329
+ELSA	0	Alive/dead status unknown	8.6	425
+ELSA	0	Dropped from sample	0.0	0
+ELSA	0	Not applicable/missing	0.0	0
+ELSA	1	Interviewed and alive	84.1	1246
+ELSA	1	Died by/before follow-up wave	3.8	54
+ELSA	1	Non-response, known alive	6.1	83
+ELSA	1	Alive/dead status unknown	5.9	84
+ELSA	1	Dropped from sample	0.0	0
+ELSA	1	Not applicable/missing	0.0	0
+ELSA	2	Interviewed and alive	80.0	358
+ELSA	2	Died by/before follow-up wave	7.0	32
+ELSA	2	Non-response, known alive	9.1	38
+ELSA	2	Alive/dead status unknown	3.9	20
+ELSA	2	Dropped from sample	0.0	0
+ELSA	2	Not applicable/missing	0.0	0

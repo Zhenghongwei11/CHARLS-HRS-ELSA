@@ -1,6 +1,6 @@
 # Statistical decision rules
 
-This document records minimal, reviewer-facing reporting conventions used throughout the pipeline.
+This document records the reporting conventions used throughout the pipeline.
 
 ## Primary estimand
 
@@ -15,4 +15,3 @@ This document records minimal, reviewer-facing reporting conventions used throug
 ## Multiplicity
 
 The analysis is organized around a small number of pre-specified contrasts (score 1 vs 0; score 2 vs 0). Sensitivity analyses are interpreted as robustness/diagnostic checks rather than confirmatory tests.
-

@@ -1,0 +1,7 @@
+Cohort	Contrast	Adjusted OR (95% CI)	P value	No. analyzed	Events
+CHARLS	Isolation score 1 vs 0	1.36 (0.89-2.09)	0.160	871	253
+CHARLS	Isolation score 2 vs 0	0.72 (0.31-1.67)	0.438	871	253
+HRS	Isolation score 1 vs 0	1.40 (0.99-1.98)	0.057	2334	322
+HRS	Isolation score 2 vs 0	1.18 (0.68-2.03)	0.552	2334	322
+ELSA	Isolation score 1 vs 0	0.78 (0.51-1.22)	0.276	1466	173
+ELSA	Isolation score 2 vs 0	1.57 (0.89-2.76)	0.118	1466	173

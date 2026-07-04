@@ -4,7 +4,7 @@ suppressPackageStartupMessages({
   library(survey)
 })
 
-# Gate 0: cross-cohort measurement gate (lightweight, reproducible)
+# Cross-cohort component comparability analysis
 # Baseline wave = 2, follow-up wave = 3 (aligned ~2-year windows across cohorts)
 
 out_dir <- "results/harmonization"
@@ -120,7 +120,7 @@ read_hrs <- function(path) {
     )
 }
 
-make_gate_df <- function(df) {
+make_component_df <- function(df) {
   df %>%
     mutate(
       baseline_intact = ifelse(adl0 == 0 & iadl0 == 0, 1, ifelse(is.na(adl0) | is.na(iadl0), NA_real_, 0)),
@@ -129,9 +129,9 @@ make_gate_df <- function(df) {
     )
 }
 
-charls <- make_gate_df(read_charls("data/interim/extracted/charls/H_CHARLS_D_Data.dta"))
-elsa <- make_gate_df(read_elsa("data/interim/extracted/elsa/gh_elsa_h.dta"))
-hrs <- make_gate_df(read_hrs("data/interim/extracted/hrs/randhrs1992_2022v1.dta"))
+charls <- make_component_df(read_charls("data/interim/extracted/charls/H_CHARLS_D_Data.dta"))
+elsa <- make_component_df(read_elsa("data/interim/extracted/elsa/gh_elsa_h.dta"))
+hrs <- make_component_df(read_hrs("data/interim/extracted/hrs/randhrs1992_2022v1.dta"))
 
 all_df <- bind_rows(charls, elsa, hrs) %>%
   filter(!is.na(age) & age >= 50)
@@ -146,7 +146,7 @@ prev_overall <- all_df %>%
     .groups = "drop"
   )
 
-write.table(prev_overall, file = file.path(out_dir, "gate0_component_prevalence_overall.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
+write.table(prev_overall, file = file.path(out_dir, "component_prevalence_overall.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
 
 # Component prevalence (baseline intact only)
 prev_intact <- all_df %>%
@@ -158,7 +158,7 @@ prev_intact <- all_df %>%
     lonely_prev = mean(lonely, na.rm = TRUE),
     .groups = "drop"
   )
-write.table(prev_intact, file = file.path(out_dir, "gate0_component_prevalence_baseline_intact.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
+write.table(prev_intact, file = file.path(out_dir, "component_prevalence_baseline_intact.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
 
 # Simple within-cohort component correlations (phi via Pearson on binary; unweighted, documented)
 cor_tbl <- all_df %>%
@@ -168,7 +168,7 @@ cor_tbl <- all_df %>%
     cor_livingalone_lonely = suppressWarnings(cor(living_alone, lonely, use = "complete.obs")),
     .groups = "drop"
   )
-write.table(cor_tbl, file = file.path(out_dir, "gate0_component_correlations.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
+write.table(cor_tbl, file = file.path(out_dir, "component_correlations.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
 
 # Component screens: unadjusted and minimally adjusted (age + sex), weighted
 fit_component <- function(df, component_name) {
@@ -247,6 +247,6 @@ screen_tbl <- bind_rows(
   fit_component(hrs, "lonely")
 )
 
-write.table(screen_tbl, file = file.path(out_dir, "gate0_component_screens.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
+write.table(screen_tbl, file = file.path(out_dir, "component_screens.tsv"), sep = "\t", row.names = FALSE, quote = FALSE)
 
-cat("Gate 0 complete. Outputs written to", out_dir, "\n")
+cat("Component comparability outputs written to", out_dir, "\n")

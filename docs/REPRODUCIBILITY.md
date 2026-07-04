@@ -21,7 +21,7 @@ This script extracts only the `.dta` files required by the analysis scripts and 
 You can run stages individually:
 
 ```bash
-Rscript scripts/gate0/run_gate0.R
+Rscript scripts/component_comparability/run_component_comparability.R
 Rscript scripts/descriptives/run_attrition_breakdown_w2w3.R
 Rscript scripts/descriptives/run_weighted_iso_distribution.R
 Rscript scripts/descriptives/run_weighted_baseline_table1.R
@@ -30,7 +30,8 @@ Rscript scripts/analysis/meta_heterogeneity_iso2c.R
 Rscript scripts/analysis/run_predicted_probabilities_by_iso_score.R
 Rscript scripts/analysis/run_exposure_sensitivity_by_cohort.R
 Rscript scripts/analysis/run_depression_overlap_sensitivity.R
-Rscript scripts/analysis/run_placebo_time_falsification.R
+Rscript scripts/analysis/run_temporal_order_diagnostic.R
+Rscript scripts/analysis/run_extended_sensitivity_analyses.R
 Rscript scripts/figures/figure1_cohort_flow_w2w3.R
 Rscript scripts/figures/figure2_model2_effects_iso2c.R
 Rscript scripts/figures/figure3_iso_distribution.R
@@ -44,4 +45,3 @@ Rscript scripts/figures/figureS2_exposure_definition_sensitivity.R
 
 - Figures: `docs/FIGURE_PROVENANCE.tsv`
 - Tables: `docs/TABLE_PROVENANCE.tsv`
-

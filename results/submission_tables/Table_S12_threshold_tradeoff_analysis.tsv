@@ -1,0 +1,7 @@
+Cohort	Trigger threshold	Flagged per 100 screened	Incident decline risk among flagged, %	Incident decline events captured, %	Incident decline events among flagged per 100 screened	No. analyzed	Events
+CHARLS	Score >=1	20.5	31.1	29.0	6.4	3671	853
+CHARLS	Score =2	2.0	29.1	2.6	0.6	3671	853
+HRS	Score >=1	38.8	25.1	46.8	9.7	4818	983
+HRS	Score =2	9.2	30.9	13.7	2.9	4818	983
+ELSA	Score >=1	28.2	15.4	40.9	4.3	5123	522
+ELSA	Score =2	6.3	21.8	12.9	1.4	5123	522

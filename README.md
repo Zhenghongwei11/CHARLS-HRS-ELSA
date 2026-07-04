@@ -51,7 +51,7 @@ bash scripts/reproduce_one_click.sh
 ## Expected outputs
 
 - Main tables: `results/submission_tables/Table_1_baseline_characteristics.tsv`, `results/submission_tables/Table_2_primary_models.tsv`
-- Sensitivity/robustness tables: `results/submission_tables/Table_S3_placebo_time_falsification.tsv`, `Table_S4_attrition_breakdown.tsv`, `Table_S5_measurement_gate_summary.tsv`
+- Supplementary tables: `results/submission_tables/Table_S3_temporal_order_diagnostic.tsv` through `Table_S12_threshold_tradeoff_analysis.tsv`
 - Main figures: `plots/publication/figure1_cohort_flow_w2w3.pdf` … `figure5_predicted_probabilities.pdf`
 - Supplementary figures: `plots/publication/figureS1_depression_overlap.pdf`, `figureS2_exposure_definition_sensitivity.pdf`
 
@@ -62,4 +62,3 @@ bash scripts/reproduce_one_click.sh
 ## Citation
 
 See `CITATION.cff` for a ready-to-use citation entry.
-

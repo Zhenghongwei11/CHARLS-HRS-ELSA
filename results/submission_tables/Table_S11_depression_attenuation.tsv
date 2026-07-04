@@ -1,0 +1,7 @@
+Cohort	Contrast	Primary adjusted OR (95% CI)	After CES-D excluding loneliness item OR (95% CI)	Log-OR attenuation, %
+CHARLS	Isolation score 1 vs 0	1.43 (1.10-1.86)	1.02 (0.76-1.37)	94.0
+CHARLS	Isolation score 2 vs 0	0.94 (0.51-1.72)	0.71 (0.39-1.30)	not summarized (primary near null)
+HRS	Isolation score 1 vs 0	1.02 (0.83-1.25)	0.93 (0.76-1.14)	not summarized (primary near null)
+HRS	Isolation score 2 vs 0	1.45 (1.12-1.89)	1.02 (0.76-1.35)	95.9
+ELSA	Isolation score 1 vs 0	1.06 (0.83-1.35)	0.95 (0.74-1.22)	not summarized (primary near null)
+ELSA	Isolation score 2 vs 0	1.38 (0.98-1.94)	0.92 (0.64-1.33)	125.5

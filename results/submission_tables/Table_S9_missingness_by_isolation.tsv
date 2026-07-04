@@ -1,0 +1,10 @@
+Cohort	Isolation score	No. baseline-intact with exposure	Missing follow-up outcome, %	Missing covariates, %	Analyzable, %
+CHARLS	0	6380	10.3	53.4	43.0
+CHARLS	1	1571	13.4	54.5	41.9
+CHARLS	2	150	13.3	43.7	48.6
+HRS	0	3380	9.7	1.2	89.2
+HRS	1	1600	12.9	1.1	86.0
+HRS	2	508	15.6	2.6	81.7
+ELSA	0	5076	17.1	12.8	72.4
+ELSA	1	1467	15.9	11.5	74.8
+ELSA	2	448	20.2	14.0	68.8

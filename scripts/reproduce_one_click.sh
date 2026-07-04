@@ -15,8 +15,8 @@ Rscript -e "if (!requireNamespace('renv', quietly=TRUE)) install.packages('renv'
 echo "Extracting required .dta files..."
 bash scripts/extract_raw_data.sh
 
-echo "Running Gate 0..."
-Rscript scripts/gate0/run_gate0.R
+echo "Running component comparability analysis..."
+Rscript scripts/component_comparability/run_component_comparability.R
 
 echo "Running descriptives..."
 Rscript scripts/descriptives/run_attrition_breakdown_w2w3.R
@@ -31,7 +31,8 @@ Rscript scripts/analysis/run_predicted_probabilities_by_iso_score.R
 echo "Running sensitivity / robustness..."
 Rscript scripts/analysis/run_exposure_sensitivity_by_cohort.R
 Rscript scripts/analysis/run_depression_overlap_sensitivity.R
-Rscript scripts/analysis/run_placebo_time_falsification.R
+Rscript scripts/analysis/run_temporal_order_diagnostic.R
+Rscript scripts/analysis/run_extended_sensitivity_analyses.R
 
 echo "Exporting figures..."
 Rscript scripts/figures/figure1_cohort_flow_w2w3.R
@@ -46,4 +47,3 @@ echo "Writing checksums..."
 bash scripts/write_checksums.sh
 
 echo "DONE."
-
